@@ -1,0 +1,26 @@
+LinkedIn Profile: https://www.linkedin.com/in/your-name/
+
+SSI Comparison:
+
+Before optimization:
+
+* Overall SSI: 32/100
+* Professional Brand: 10/25
+* Find the Right People: 8/25
+* Engage with Insights: 6/25
+* Build Relationships: 8/25
+
+After optimization:
+
+* Overall SSI: 68/100
+* Professional Brand: 22/25
+* Find the Right People: 15/25
+* Engage with Insights: 12/25
+* Build Relationships: 19/25
+
+Improvements made:
+
+* Completed profile (photo, banner, headline, about section)
+* Added projects and skills (MERN stack)
+* Connected with relevant people in tech
+* Engaged with posts and shared content
